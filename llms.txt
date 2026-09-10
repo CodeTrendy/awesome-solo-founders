@@ -1,0 +1,32 @@
+# Awesome Solo Founders
+
+> Curated places day-0 and solo founders get found. Every discovery and listing
+> entry carries a tag saying what we found when we checked the link, and the
+> method is published so anyone can repeat it.
+
+This list is plain Markdown in one file and is meant to be read by agents as
+well as people. There is no JavaScript, no pagination and no login.
+
+- Full list: README.md in this repository
+- Raw: https://raw.githubusercontent.com/netadror/awesome-solo-founders/main/README.md
+
+## What the tags mean
+
+- `eyes+dofollow` — the listing's link to your own site was not marked nofollow,
+  ugc or sponsored when we checked a real listing page. A claim about the link
+  only, never about traffic.
+- `spike-only` — shaped around a launch day or week.
+- `DR-claim-only` — sells the link rather than the audience.
+- `community` — a place to talk to people, not a place to be indexed.
+- `unknown` — we could not verify the link attribute from outside. Not a verdict.
+
+## What this list does not claim
+
+Traffic estimates for any site, including its maintainer's own. Rankings: order
+within a section is not a verdict. Permanence: a rel attribute can change the
+day after it is checked, so every tag carries the date it was checked.
+
+## Maintainer disclosure
+
+Maintained by the person behind WhatAreYouBuilding.AI, which appears in two of
+the seven sections and is tagged by the same published check as everything else.
