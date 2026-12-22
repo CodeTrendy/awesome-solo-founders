@@ -72,6 +72,7 @@ The tag is the answer. Everything here was checked on a real listing page, not o
 - [Smol Launch](https://smollaunch.com) — Small launch board for indie products · products · global · `eyes+dofollow` · listed products get `rel="noopener noreferrer"` while paid placements are correctly marked `rel="sponsored nofollow"`
 - [Uneed](https://www.uneed.best) — Daily and weekly tool launches · products · global · `unknown` · the tool's own link is rendered in the browser, so we could not read its attributes from outside
 - [BetaList](https://betalist.com) — Pre-launch and early-stage startups · products · global · `spike-only` · the visit link goes through an internal redirect marked `rel="noopener nofollow"`, so the link does not count for you
+- [CodeTrendy](https://codetrendy.com) — Directory of new startups, dev tools and online products · products · global · `eyes+dofollow` · only on paid listings (from $21), where the link is `rel="noopener noreferrer"`; free listings are `nofollow`, need a badge on your homepage and wait at least 30 days
 
 ### 4. What are the honest Product Hunt alternatives?
 
